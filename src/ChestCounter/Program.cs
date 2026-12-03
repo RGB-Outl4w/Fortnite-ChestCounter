@@ -869,6 +869,7 @@ object BuildGuiState()
         lang = L.Code,
         appName,
         version = AppInfo.VersionText,
+        displayVersion = AppInfo.DisplayVersion,
         player = profile?.Name,
         firstRun = welcome,
         autoClose = autoCloseAt != null,

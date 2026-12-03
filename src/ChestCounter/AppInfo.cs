@@ -7,6 +7,9 @@ public static class AppInfo
 
     public static string VersionText => $"{Version.Major}.{Version.Minor}.{Math.Max(0, Version.Build)}";
 
+    private const string UpstreamVersion = "1.5.1";
+    public static string DisplayVersion => L.T($"Fork {VersionText} · based on LED-N {UpstreamVersion}", $"Форк {VersionText} · на базе LED-N {UpstreamVersion}");
+
     public const string Repo = "RGB-Outl4w/Fortnite-ChestCounter";
     /// <summary>
     /// Treasure hunt data (content/content.json, assets/treasures) comes from the original project, which updates it
